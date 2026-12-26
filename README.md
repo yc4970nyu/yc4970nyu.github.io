@@ -1,4 +1,4 @@
-# Louis Line
+# Louis' Journey
 
 Personal website of Louis Cui: a train ride through Suzhou, New York, Shenzhen, Cambridge and Boston.
 
